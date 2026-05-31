@@ -7,7 +7,7 @@ This file contains a variety of links to prior art in this area including relate
 ## Papers
 
 - TS design and wording paper [p0052 - Generic Scope Guard and RAII Wrapper for the Standard Library](https://wg21.link/p0052)
-- TS adoption paper [p1411 - Please reconsider <scope> for C++20](https://wg21.link/p1411)
+- TS adoption paper [p1411 - Please reconsider scope for C++20](https://wg21.link/p1411)
 - [N3677 A Proposal to Add additional RAII Wrappers to the Standard Library](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2013/n3677.html)
 - [N4152 uncaught_exceptions - Sutter](https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2014/n4152.pdf)
 
